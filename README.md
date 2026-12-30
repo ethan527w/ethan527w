@@ -2,6 +2,8 @@
 
 I build FPGA systems for low-latency market data and study how wearable sensors can anticipate changes in gait. I publish as **Yichen Wu**.
 
+I graduated *cum laude* from The Storm King School in 2026 and will start electrical engineering at NYU Tandon in January 2027.
+
 [Portfolio](https://ethan527w.github.io/) · [中文](https://ethan527w.github.io/zh-index.html) · [Academic CV](https://ethan527w.github.io/assets/Ethan_Wu_Academic_CV.pdf) · [Writing](https://ethan527w.github.io/writing.html)
 
 **[TickFlow](https://github.com/ethan527w/TickFlow-v2) · When should an order book stop quoting?**  
